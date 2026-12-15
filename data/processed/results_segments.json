@@ -1,0 +1,8 @@
+{
+  "best_k": 3,
+  "names": {
+    "0": "Loyal Frequent Orderers",
+    "1": "Premium Occasional Spenders",
+    "2": "New Low-Frequency Users"
+  }
+}
