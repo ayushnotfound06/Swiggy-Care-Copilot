@@ -283,7 +283,9 @@ Model evaluation metrics are provided in the Results Summary and the detailed re
 
 The refund-risk model includes a fairness evaluation comparing Metro and Tier-2 city groups.
 
-The fairness results are indicative because the synthetic dataset and the number of positive examples in some groups are limited.
+The test-set fairness check found that the share of orders flagged as high risk was 0.110 for Metro customers and 0.193 for Tier-2 customers, a gap of 0.082. The recall gap was 0.052, while the precision gap was 0.147, which was above the report's 0.10 tolerance and is not clearly acceptable.
+
+These results are indicative only because the Tier-2 test group contains just 18 positive refund cases. Further evaluation and threshold or training-weight adjustments would be needed before any real-world use.
 
 Other limitations include:
 
@@ -321,20 +323,17 @@ These are proposed monitoring rules, not claims that a live monitoring service i
 
 ### Files maintained in Git
 
-- Python source code.
-- Application and API code.
-- Requirements and configuration files.
-- Synthetic raw and processed datasets.
-- Trained model artefacts required by the assignment.
-- Prompts and policy documents.
-- Markdown reports and evaluation results.
-- Tests and project documentation.
+Git is used for source code, application code, tests, requirements, prompts, policy documents, README files and Markdown reports.
 
-### Larger future production artefacts
+The small synthetic datasets, processed outputs and trained model artefacts are also committed to this repository because they are required for this academic submission and allow the project to be inspected and reproduced.
 
-For a future system using real, frequently changing datasets or larger model files, a data and model versioning solution such as DVC could be considered.
+### Git versus data and model versioning
 
-A trained model depends on its data version, preprocessing, train/test split, random seed, library versions and hyperparameters. Source code alone is not sufficient to reproduce the exact model artefact.
+For a larger production project, DVC or a similar data-and-model versioning system would be more suitable for large raw datasets, frequently changing processed datasets and large model artefacts.
+
+Git would retain the source code and DVC metadata, while the actual large files would be stored in configured remote storage.
+
+A model cannot be reproduced from source code alone. Its result also depends on the exact dataset version, preprocessing steps, train/test split, random seed, library versions and hyperparameters. These must be tracked alongside the model.
 
 ---
 
