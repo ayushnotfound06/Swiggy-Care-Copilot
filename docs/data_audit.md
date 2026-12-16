@@ -1,6 +1,6 @@
 # Data audit (Part A)
 
-Python 3.12.3, NumPy 2.5.4, pandas 3.0.6.
+Python 3.12.10, NumPy 2.5.4, pandas 3.0.6.
 
 ## 1. Raw orders (`data/raw/orders.csv`)
 

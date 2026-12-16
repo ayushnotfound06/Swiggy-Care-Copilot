@@ -3,7 +3,7 @@ import os
 import re
 
 # Minimum top-1 cosine score for the retrieved context to count as sufficient (this line is rewritten by src/rag.py).
-MIN_SCORE = 0.3
+MIN_SCORE = 0.219
 NO_ANSWER = "No policy found for this question."
 MAX_ANSWER_WORDS = 70
 

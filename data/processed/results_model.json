@@ -1,0 +1,34 @@
+{
+  "champion": "XGBoost (randomized)",
+  "risk_threshold": 0.2,
+  "v2_roc_auc": 0.7959111476758535,
+  "v2_f1_at_0.5": 0.3333333333333333,
+  "v2_precision_at_thr": 0.38235294117647056,
+  "v2_recall_at_thr": 0.4588235294117647,
+  "v2_f1_at_thr": 0.41711229946524064,
+  "v1_model": "Logistic regression",
+  "v1_roc_auc": 0.790111065405183,
+  "v1_f1": 0.34285714285714286,
+  "cv_best_score": 0.4098105482571356,
+  "tuning_scorer": "average_precision",
+  "fairness": [
+    {
+      "group": "Metro",
+      "n": 634,
+      "positives": 67,
+      "actual refund rate": 0.1056782334384858,
+      "share predicted risky": 0.11041009463722397,
+      "recall": 0.44776119402985076,
+      "precision": 0.42857142857142855
+    },
+    {
+      "group": "Tier-2",
+      "n": 166,
+      "positives": 18,
+      "actual refund rate": 0.10843373493975904,
+      "share predicted risky": 0.1927710843373494,
+      "recall": 0.5,
+      "precision": 0.28125
+    }
+  ]
+}

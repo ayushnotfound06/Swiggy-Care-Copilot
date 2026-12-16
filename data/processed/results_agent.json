@@ -1,0 +1,7 @@
+{
+  "scenarios_passed": 8,
+  "turn3_ok": true,
+  "turn11_ok": true,
+  "turn12_ok": true,
+  "max_buffer_tokens": 150
+}

@@ -1,0 +1,12 @@
+{
+  "hit1_section": 10,
+  "hit3_section": 11,
+  "hit1_fixed": 9,
+  "hit3_fixed": 12,
+  "hit1_keyword": 5,
+  "hit3_keyword": 8,
+  "min_score": 0.219,
+  "in_scope_correct": 10,
+  "out_scope_refused": 3,
+  "wrongly_refused": 0
+}

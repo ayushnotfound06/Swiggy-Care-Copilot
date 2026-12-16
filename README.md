@@ -57,8 +57,19 @@ tests/           light unit tests
 
 ## Versions used
 <!-- VERSIONS:START -->
-* Python 3.12.3, numpy 2.5.4, pandas 3.0.6, scikit-learn 1.9.1 (used when Part A and the segmentation were generated)
-* Run `python -m src.make_readme` after `run_all.sh` to list the versions actually installed.
+* Python 3.12.10
+* numpy 2.5.4
+* pandas 3.0.6
+* scikit-learn 1.9.1
+* scipy 1.18.1
+* joblib 1.6.0
+* xgboost 3.0.2
+* torch 2.8.0
+* sentence-transformers 5.1.0
+* fastapi 0.116.1
+* uvicorn 0.35.0
+* pydantic 2.11.7
+* requests 2.34.2
 <!-- VERSIONS:END -->
 
 Actual counts (Python 3.12.3, NumPy 2.5.4, pandas 3.0.6): orders.csv 4,080 x 21 with 80 duplicates, 4,000 unique orders, 1,048 customers,
@@ -70,9 +81,18 @@ verified where this repository was assembled (no internet); if pip cannot find o
 <!-- RESULTS:START -->
 | Part | Item | Value |
 |---|---|---|
-| A | Clean orders | 4,000 rows, 0 missing, 410 high-value flagged |
-| B | Segments | K = 3 (silhouette 0.700): Loyal Frequent Orderers, Premium Occasional Spenders, New Low-Frequency Users |
-| B-F | All other results | not generated yet: run `bash run_all.sh`, which refills this table |
+| B | Champion | XGBoost (randomized) (RISK_THRESHOLD = 0.2) |
+| B | Test ROC AUC / F1 at 0.5 | 0.796 / 0.333 |
+| B | Precision / recall / F1 at RISK_THRESHOLD | 0.382 / 0.459 / 0.417 |
+| C | TF-IDF + LR macro-F1 | 0.9665 |
+| C | Embeddings + MLP macro-F1 | 0.9779 |
+| C | Routing classifier chosen | mlp |
+| D | Section chunks hit@1 / hit@3 | 10/12 / 11/12 |
+| D | Fixed chunks hit@1 / hit@3 | 9/12 / 12/12 |
+| D | Keyword baseline hit@1 / hit@3 | 5/12 / 8/12 |
+| D | MIN_SCORE; out-of-scope refused | 0.219; 3/3 |
+| E | Scenarios matching expected | 8/8 |
+| B | Fairness (Metro vs Tier-2) share flagged | 0.110 vs 0.193 |
 <!-- RESULTS:END -->
 
 ## Model card
