@@ -37,7 +37,7 @@ Python 3.12.3, NumPy 2.5.4, pandas 3.0.6.
 
 ### `df.describe()` (numeric columns, raw file)
 
-| index | count | mean | std | min | 25% | 50% | 75% | max |
+| column | count | mean | std | min | 25% | 50% | 75% | max |
 |---|---|---|---|---|---|---|---|---|
 | order_hour | 4080.000 | 17.283 | 3.780 | 10.000 | 14.000 | 18.000 | 20.000 | 23.000 |
 | items_count | 4080.000 | 3.589 | 1.584 | 1.000 | 2.000 | 3.000 | 5.000 | 9.000 |

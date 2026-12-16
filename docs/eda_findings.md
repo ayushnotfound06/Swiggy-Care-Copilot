@@ -13,7 +13,7 @@ Computed on the 4000 unique raw orders (80 duplicates dropped; missing values le
 
 Skewness (pandas `skew()`):
 
-| index | skewness |
+| column | skewness |
 |---|---|
 | order_value_inr | 12.594 |
 | delivery_distance_km | 1.065 |
@@ -33,7 +33,7 @@ Skewness (pandas `skew()`):
 
 ## (c) Correlation of each numeric column with `refund_requested` (sorted by |r|)
 
-| index | pearson r |
+| column | pearson r |
 |---|---|
 | delay_min | 0.386 |
 | actual_delivery_min | 0.332 |
